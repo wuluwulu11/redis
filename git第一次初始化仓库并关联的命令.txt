@@ -1,0 +1,18 @@
+第一次初始化仓库并关联
+# 进入本地项目目录
+cd D:/java_redis_study
+
+# 初始化 Git 仓库（如果尚未初始化）
+git init
+
+# 添加所有文件到暂存区
+git add .
+
+# 提交到本地仓库
+git commit -m "首次提交"
+
+# 关联 Gitee 远程仓库（替换为你的仓库地址）
+git remote add origin https://gitee.com/wulubani/redis.git
+
+# 推送到远程仓库（首次推送需要 -u 参数）
+git push -u origin main
